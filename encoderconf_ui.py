@@ -88,7 +88,7 @@ class LocalEncoderConf(EncoderOption,CommunicationHandler):
         layout.setContentsMargins(0,0,0,0)
 
         self.spinBox_cpr = QSpinBox()
-        self.spinBox_cpr.setRange(0,0xffff)
+        self.spinBox_cpr.setRange(0,0x7fffffff)
         layout.addWidget(QLabel("CPR = 4x PPR"))
         layout.addRow(QLabel("CPR:"),self.spinBox_cpr)
 
